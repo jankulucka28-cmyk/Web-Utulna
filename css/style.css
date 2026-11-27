@@ -3394,35 +3394,9 @@ h6 {
     padding-bottom: 2rem;
 }
 
-.location-facts {
-    list-style: none;
-    padding: 0;
-    margin: 0 auto 2rem;
-    max-width: 1000px;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 1.25rem;
-}
 
-.location-facts li {
-    background: var(--color-card-bg);
-    border: 1px solid var(--color-border);
-    border-radius: var(--border-radius-card);
-    padding: 1.5rem;
-    line-height: 1.6;
-    color: var(--color-text);
-}
 
-.location-facts i {
-    display: block;
-    font-size: 1.4rem;
-    color: var(--color-secondary);
-    margin-bottom: 0.75rem;
-}
 
-.location-facts strong {
-    color: var(--color-primary);
-}
 
 .location-map-link {
     text-align: center;
@@ -3450,18 +3424,73 @@ h6 {
     }
 }
 
-.location-drive {
+/* Časy jízdy autem z měst */
+.drive-times {
+    max-width: 1000px;
+    margin: 0 auto 2rem;
     text-align: center;
-    max-width: none;
-    margin: 0 auto 1.5rem;
+}
+
+.drive-times-label {
+    display: block;
+    font-family: var(--font-base);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+    margin-bottom: 1rem;
+}
+
+.drive-times ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+}
+
+.drive-times li {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-card);
+    padding: 1.5rem 0.75rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.drive-times strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--color-primary);
+    white-space: nowrap;
+}
+
+.drive-times li span {
+    font-family: var(--font-base);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
     color: var(--color-text);
 }
 
-.location-drive i {
-    color: var(--color-secondary);
-    margin-right: 0.5rem;
-}
+@media (max-width: 768px) {
+    .drive-times ul {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+    }
 
-.location-drive span {
-    white-space: nowrap;
+    .drive-times li:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .drive-times strong {
+        font-size: 1.5rem;
+    }
 }
