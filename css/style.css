@@ -3465,3 +3465,20 @@ h6 {
 .feature-text span {
     line-height: 1.4;
 }
+
+/* Na širokých obrazovkách se texty bublin vejdou na jeden řádek */
+@media (min-width: 1200px) {
+    .hero-features {
+        gap: 1.25rem;
+    }
+
+    .feature-pill {
+        padding: 1.1rem 1.4rem;
+        gap: 12px;
+    }
+
+    .feature-text h4,
+    .feature-text span {
+        white-space: nowrap;
+    }
+}
