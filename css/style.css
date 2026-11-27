@@ -516,7 +516,7 @@ header.scrolled {
     object-fit: contain;
 }
 
-.feature-pill:nth-child(4) .feature-circle img {
+.feature-circle img[src*="ikona 4"] {
     width: 3.1rem;
     height: 3.1rem;
 }
