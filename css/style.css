@@ -3981,3 +3981,86 @@ body.has-promo main {
         min-width: 1.8rem;
     }
 }
+
+/* Sněžení: ručně kreslené vločky jako v zimní kampani */
+.snow::before {
+    background-image: url("../Obrazky/snih-kresleny-1.svg");
+    background-size: 520px 520px;
+    animation: snow-draw 30s linear infinite;
+}
+
+.snow::after {
+    background-image: url("../Obrazky/snih-kresleny-2.svg");
+    background-size: 380px 380px;
+    animation: snow-draw-far 24s linear infinite;
+}
+
+@keyframes snow-draw {
+    from { background-position: 0 0; }
+    to { background-position: 40px 520px; }
+}
+
+@keyframes snow-draw-far {
+    from { background-position: 0 0; }
+    to { background-position: -20px 380px; }
+}
+
+.hero-claim {
+    max-width: none;
+    margin: -0.5rem auto 1.25rem;
+    font-family: var(--font-base);
+    font-size: 1.3rem;
+    color: var(--color-white);
+}
+
+.hero-claim strong {
+    color: var(--color-secondary-on-dark);
+}
+
+.hero-note {
+    max-width: none;
+    margin: -2rem auto 0;
+    font-family: 'Caveat', cursive;
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: var(--color-white);
+    transform: rotate(-3deg);
+}
+
+@media (max-width: 768px) {
+    .hero-claim {
+        font-size: 1.1rem !important;
+    }
+
+    .hero-note {
+        font-size: 1.35rem !important;
+        margin-top: -1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .subpage-hero p.hero-claim,
+    .subpage-hero p.hero-note {
+        text-align: center !important;
+        width: 100% !important;
+    }
+
+    .hero-claim {
+        margin: 0.25rem auto 1rem !important;
+    }
+
+    .hero-note {
+        font-size: 1.5rem !important;
+    }
+}
+
+@media (max-width: 768px) {
+    .subpage-hero p.hero-note {
+        font-size: 1.5rem !important;
+        line-height: 1.2 !important;
+    }
+
+    .subpage-hero p.hero-claim {
+        font-size: 1.1rem !important;
+    }
+}
