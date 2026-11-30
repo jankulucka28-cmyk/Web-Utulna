@@ -3532,8 +3532,9 @@ body.has-promo header.scrolled {
     top: calc(var(--promo-h) + 0.5rem) !important;
 }
 
-body.has-promo .subpage-hero {
-    padding-top: calc(var(--promo-h) + 8rem);
+/* Obsah posuneme o výšku pruhu, aby menu nepřekrývalo úvodní obrazovku */
+body.has-promo main {
+    padding-top: var(--promo-h);
 }
 
 @media (max-width: 768px) {
@@ -3548,10 +3549,6 @@ body.has-promo .subpage-hero {
 
     .promo-short {
         display: inline;
-    }
-
-    body.has-promo .subpage-hero {
-        padding-top: calc(var(--promo-h) + 7rem) !important;
     }
 }
 
