@@ -4074,3 +4074,114 @@ body.has-promo main {
     color: #e8a15c;
     font-weight: 700;
 }
+
+/* Obsah balení: věrnější podoba reklamy L (fotka, vrstevnice, velký claim) */
+.pack {
+    position: relative;
+    overflow: hidden;
+    padding: 0 0 3rem;
+    text-align: left;
+}
+
+.pack-topo {
+    position: absolute;
+    inset: -10%;
+    background: url("../Obrazky/topo-svetla.svg") center / cover;
+    opacity: 0.06;
+    pointer-events: none;
+}
+
+.pack-photo {
+    height: 380px;
+    background: url("../Obrazky/obsah-baleni.jpg") center 60% / cover;
+}
+
+.pack-card {
+    position: relative;
+    max-width: none;
+    margin: -110px 2.5rem 2.5rem;
+    border-radius: 26px;
+    padding: 1.5rem 2rem 0.5rem;
+    box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.6);
+}
+
+.pack-lab {
+    border-bottom-width: 2px;
+}
+
+.pack-grid li {
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 0.8rem 0;
+}
+
+.pack-grid .zero s {
+    text-decoration-thickness: 2px;
+}
+
+.pack-claim {
+    position: relative;
+    margin: 0 2.5rem 2rem;
+    text-align: left;
+    line-height: 1.05;
+}
+
+.pack-claim .a {
+    display: block;
+    font-weight: 300;
+    font-size: clamp(1.6rem, 3.2vw, 2.4rem);
+    color: var(--color-bg);
+}
+
+.pack-claim .b {
+    display: block;
+    font-weight: 600;
+    font-size: clamp(2.2rem, 4.8vw, 3.6rem);
+    letter-spacing: -0.02em;
+    color: var(--color-white);
+}
+
+.pack-claim .b em {
+    font-style: normal;
+    color: #e8a15c;
+}
+
+.pack > .btn {
+    position: relative;
+    margin-left: 2.5rem;
+}
+
+@media (max-width: 768px) {
+    .pack {
+        padding: 0 0 2rem;
+    }
+
+    .pack-photo {
+        height: 240px;
+    }
+
+    .pack-card {
+        margin: -70px 1rem 2rem;
+        padding: 1.1rem 1.1rem 0.25rem;
+    }
+
+    .pack-grid li {
+        font-size: 0.92rem;
+    }
+
+    .pack-claim {
+        margin: 0 1.25rem 1.5rem;
+    }
+
+    .pack-claim .a {
+        font-size: 1.5rem !important;
+    }
+
+    .pack-claim .b {
+        font-size: 2.1rem !important;
+    }
+
+    .pack > .btn {
+        margin-left: 1.25rem;
+    }
+}
