@@ -3684,3 +3684,35 @@ body.has-promo main {
         font-size: 1.3rem;
     }
 }
+
+/* Stránka poukazů: náhled tištěného poukazu */
+.voucher-preview {
+    max-width: 1000px;
+    margin: 0 auto 3rem;
+    text-align: center;
+}
+
+.voucher-preview-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.voucher-preview-cards img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(26, 35, 16, 0.18);
+}
+
+.voucher-preview figcaption {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    color: var(--color-text);
+}
+
+@media (max-width: 768px) {
+    .voucher-preview-cards {
+        grid-template-columns: 1fr;
+    }
+}
