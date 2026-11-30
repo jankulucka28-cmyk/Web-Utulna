@@ -4185,3 +4185,24 @@ body.has-promo main {
         margin-left: 1.25rem;
     }
 }
+
+/* Obsah balení: víc fotky, postel a polštáře nad kartou */
+.pack-photo {
+    height: 480px;
+    background-position: center 100%;
+}
+
+.pack-card {
+    margin-top: -60px;
+}
+
+@media (max-width: 768px) {
+    .pack-photo {
+        height: 300px;
+        background-position: 62% 100%;
+    }
+
+    .pack-card {
+        margin-top: -40px;
+    }
+}
