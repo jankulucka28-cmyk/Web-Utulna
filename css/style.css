@@ -4064,3 +4064,13 @@ body.has-promo main {
         font-size: 1.1rem !important;
     }
 }
+
+/* Claim: lepší čitelnost na fotce */
+.hero-claim {
+    text-shadow: 0 1px 12px rgba(0, 0, 0, 0.55);
+}
+
+.hero-claim strong {
+    color: #e8a15c;
+    font-weight: 700;
+}
