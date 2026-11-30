@@ -3553,43 +3553,8 @@ body.has-promo main {
 }
 
 /* Stránka poukazů: fakta a vánoční termín */
-.voucher-facts {
-    max-width: 700px;
-    margin: 0 auto 1.5rem;
-    background: var(--color-card-bg);
-    border: 1px solid var(--color-border);
-    border-radius: var(--border-radius-card);
-    padding: 2rem 2.5rem;
-}
-
-.voucher-facts h3 {
-    color: var(--color-primary);
-    font-size: 1.3rem;
-    margin-bottom: 1rem;
-}
-
-.voucher-facts ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-.voucher-facts li {
-    padding: 0.4rem 0;
-    line-height: 1.6;
-    color: var(--color-text);
-}
-
-.voucher-facts li + li {
-    border-top: 1px solid var(--color-border);
-}
-
-.voucher-facts strong {
-    color: var(--color-primary);
-}
-
 .voucher-xmas {
-    max-width: 700px;
+    max-width: 1000px;
     margin: 0 auto 3rem;
     padding: 1rem 1.5rem;
     border-radius: var(--border-radius-card);
@@ -3603,11 +3568,6 @@ body.has-promo main {
     color: var(--color-bg);
 }
 
-@media (max-width: 768px) {
-    .voucher-facts {
-        padding: 1.5rem;
-    }
-}
 
 @media (max-width: 430px) {
     .promo-extra {
@@ -3664,5 +3624,63 @@ body.has-promo main {
     .promo-cta {
         font-size: 0.72rem;
         padding: 0.25rem 0.7rem;
+    }
+}
+
+/* Stránka poukazů: dlaždice s fakty (stejný styl jako časy jízdy) */
+.voucher-tiles {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto 1.5rem;
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.voucher-tiles li {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--border-radius-card);
+    padding: 1.5rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.35rem;
+}
+
+.voucher-tiles span {
+    font-family: var(--font-base);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+}
+
+.voucher-tiles strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--color-primary);
+    white-space: nowrap;
+}
+
+.voucher-tiles small {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--color-text);
+}
+
+@media (max-width: 768px) {
+    .voucher-tiles {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+    }
+
+    .voucher-tiles strong {
+        font-size: 1.3rem;
     }
 }
