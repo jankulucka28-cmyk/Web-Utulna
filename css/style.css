@@ -3702,6 +3702,7 @@ body.has-promo main {
     width: 100%;
     height: auto;
     border-radius: 10px;
+    border: 1px solid var(--color-border);
     box-shadow: 0 12px 30px rgba(26, 35, 16, 0.18);
 }
 
