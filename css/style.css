@@ -3717,3 +3717,64 @@ body.has-promo main {
         grid-template-columns: 1fr;
     }
 }
+
+/* Sněžení v úvodní sekci stránky poukazů (zima 2026) */
+.snow {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.snow::before,
+.snow::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-repeat: repeat;
+}
+
+/* Bližší, větší vločky */
+.snow::before {
+    background-image:
+        radial-gradient(circle at 20px 30px, rgba(255, 255, 255, 0.9) 0 2.5px, transparent 3.5px),
+        radial-gradient(circle at 140px 90px, rgba(255, 255, 255, 0.8) 0 2px, transparent 3px),
+        radial-gradient(circle at 250px 20px, rgba(255, 255, 255, 0.9) 0 3px, transparent 4px),
+        radial-gradient(circle at 80px 190px, rgba(255, 255, 255, 0.7) 0 2px, transparent 3px),
+        radial-gradient(circle at 210px 240px, rgba(255, 255, 255, 0.85) 0 2.5px, transparent 3.5px);
+    background-size: 300px 300px;
+    animation: snow-fall 14s linear infinite;
+}
+
+/* Vzdálenější, menší vločky */
+.snow::after {
+    background-image:
+        radial-gradient(circle at 30px 60px, rgba(255, 255, 255, 0.6) 0 1.5px, transparent 2.5px),
+        radial-gradient(circle at 120px 20px, rgba(255, 255, 255, 0.5) 0 1px, transparent 2px),
+        radial-gradient(circle at 160px 140px, rgba(255, 255, 255, 0.6) 0 1.5px, transparent 2.5px),
+        radial-gradient(circle at 60px 160px, rgba(255, 255, 255, 0.5) 0 1px, transparent 2px);
+    background-size: 180px 180px;
+    animation: snow-fall-far 9s linear infinite;
+}
+
+@keyframes snow-fall {
+    from { background-position: 0 0; }
+    to { background-position: 60px 300px; }
+}
+
+@keyframes snow-fall-far {
+    from { background-position: 0 0; }
+    to { background-position: -30px 180px; }
+}
+
+.hero-snow .container {
+    z-index: 3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .snow::before,
+    .snow::after {
+        animation: none;
+    }
+}
