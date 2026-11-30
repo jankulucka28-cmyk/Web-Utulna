@@ -4206,3 +4206,8 @@ body.has-promo main {
         margin-top: -40px;
     }
 }
+
+/* Odkaz na rezervační widget: kotva pod pevným menu */
+#previo-booking-engine {
+    scroll-margin-top: 140px;
+}
