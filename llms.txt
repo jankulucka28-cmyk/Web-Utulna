@@ -7,12 +7,20 @@
 ## Hlavní stránky
 
 - [Úvod](https://utulna-rychleby.cz/): Představení ÚTULNY, co host uvnitř najde a jak vypadá pobyt.
-- [Ceník a rezervace](https://utulna-rychleby.cz/cenik): Ceny za noc podle sezóny, délky pobytu a rezervační formulář.
+- [Ceník a rezervace](https://utulna-rychleby.cz/cenik): Cena za noc (Po–Čt od 1 800 Kč, Pá–Ne od 2 400 Kč) a online rezervace.
 - [Galerie](https://utulna-rychleby.cz/galerie): Fotografie interiéru, exteriéru a okolní krajiny.
 - [Tipy na výlety](https://utulna-rychleby.cz/tipy-na-vylety): Doporučená místa v Rychlebských horách a Jeseníkách — rozhledny, naučné stezky, zatopené lomy, hrady.
 - [Časté dotazy](https://utulna-rychleby.cz/caste-dotazy): Odpovědi na otázky k ubytování, vybavení, zvířatům a storno podmínkám.
 - [Dárkové poukazy](https://utulna-rychleby.cz/darkove-poukazy): Poukaz na pobyt jako dárek.
-- [Kontakt](https://utulna-rychleby.cz/kontakt): Kontaktní údaje, poloha a mapa.
+- [Kontakt](https://utulna-rychleby.cz/kontakt): Telefon, e-mail a poloha (okraj Vápenné, 12 km od Jeseníku).
+
+## Dárkové poukazy
+
+- Poukaz na pobyt pro 2 osoby, od 1 800 Kč (1 noc Po–Čt) a 2 400 Kč (1 noc Pá–Ne).
+- Doručení e-mailem jako PDF pár minut po zaplacení; tištěný poukaz poštou.
+- Platnost 12 měsíců, termín si obdarovaný vybere v online rezervaci s kódem.
+- Vánoce 2026: e-mailový poukaz lze koupit i 24. 12.; tištěný do 15. 12.
+- Objednávka: https://utulna-rychleby.cz/darkove-poukazy
 
 ## Dokumenty
 
