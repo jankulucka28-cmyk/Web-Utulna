@@ -3778,3 +3778,73 @@ body.has-promo main {
         animation: none;
     }
 }
+
+/* Menu: položky se nezalamují, mezery se přizpůsobí šířce okna */
+@media (min-width: 769px) {
+    .nav-link {
+        white-space: nowrap;
+    }
+
+    .nav-menu {
+        gap: clamp(0.9rem, 1.8vw, 2.5rem);
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+    .nav-link {
+        letter-spacing: 1px;
+        font-size: 0.72rem;
+    }
+
+    .nav-container {
+        padding: 0.35rem 1rem;
+    }
+}
+
+.logo {
+    flex-shrink: 0;
+}
+
+@media (min-width: 769px) and (max-width: 1040px) {
+    .logo img {
+        height: 32px;
+    }
+
+    .nav-menu {
+        gap: 0.8rem;
+    }
+
+    .nav-link {
+        font-size: 0.66rem;
+        letter-spacing: 0.5px;
+    }
+
+    .nav-link.btn {
+        padding: 0.7rem 1.1rem;
+    }
+}
+
+@media (min-width: 1041px) and (max-width: 1100px) {
+    .nav-menu {
+        gap: 1.1rem;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 860px) {
+    .nav-menu {
+        gap: 0.55rem;
+    }
+
+    .nav-link {
+        font-size: 0.62rem;
+        letter-spacing: 0;
+    }
+
+    .nav-link.btn {
+        padding: 0.6rem 0.9rem;
+    }
+
+    .nav-container {
+        padding: 0.35rem 0.75rem;
+    }
+}
