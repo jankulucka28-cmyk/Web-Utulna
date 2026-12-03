@@ -4221,50 +4221,74 @@ body.has-promo main {
     color: rgba(51, 51, 51, 0.6);
 }
 
-/* Stránka poukazů: stručný návod nad okénkem Previa */
+/* Stránka poukazů: lehký návod tří kroků nad okénkem Previa */
 .voucher-howto {
-    max-width: 640px;
-    margin: 0 auto 2.5rem;
-    background: var(--color-card-bg);
-    border: 1px solid var(--color-border);
-    border-radius: var(--border-radius-card);
-    padding: 2rem 2.25rem;
-}
-
-.voucher-howto h3 {
+    max-width: 1000px;
+    margin: 0 auto 3rem;
     text-align: center;
-    font-size: 1.3rem;
-    color: var(--color-primary);
-    margin-bottom: 1.25rem;
 }
 
-.voucher-howto ol {
-    margin: 0 0 1.25rem;
-    padding-left: 1.4rem;
+.voucher-howto .editorial-tag {
+    display: block;
+    margin-bottom: 1.75rem;
 }
 
-.voucher-howto li {
-    margin-bottom: 0.6rem;
-    line-height: 1.6;
+.howto-steps {
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.howto-steps li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.9rem;
+    max-width: 260px;
+    margin: 0 auto;
+    font-size: 0.95rem;
+    line-height: 1.5;
     color: var(--color-text);
 }
 
-.voucher-howto li::marker {
-    color: var(--color-secondary);
+.howto-n {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: var(--color-bg);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.35rem;
     font-weight: 700;
 }
 
-.voucher-howto p {
+.howto-note {
     margin: 0;
-    text-align: center;
-    font-size: 0.9rem;
-    line-height: 1.6;
-    color: rgba(51, 51, 51, 0.7);
     max-width: none;
+    font-size: 0.9rem;
+    color: rgba(51, 51, 51, 0.6);
 }
 
 @media (max-width: 768px) {
+    .howto-steps {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+}
     .voucher-howto {
         padding: 1.5rem 1.25rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .voucher-howto .editorial-tag {
+        text-align: center !important;
+        width: 100% !important;
     }
 }
