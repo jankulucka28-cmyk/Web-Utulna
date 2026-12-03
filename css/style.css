@@ -4211,3 +4211,12 @@ body.has-promo main {
 #previo-booking-engine {
     scroll-margin-top: 140px;
 }
+
+/* Dlaždice Cena: ceny za noc jako orientace pod hodnotou poukazu */
+.voucher-tiles .tile-sub {
+    display: block;
+    margin-top: 0.6rem;
+    font-size: 0.75rem;
+    line-height: 1.6;
+    color: rgba(51, 51, 51, 0.6);
+}
